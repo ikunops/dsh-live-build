@@ -1,0 +1,7 @@
+- insert:
+    - id: live-build
+      name: 'dsh-live-build'
+      config:
+        file: 'E:/deepseek项目/live-build-demo/index.html'
+        pollMs: 120
+        maxSnapshots: 120

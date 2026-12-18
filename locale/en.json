@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Live page build",
+    "description": "Watch a page being built step by step: every block that is added or changed is outlined as it lands; pause, step back and forward, or replay the build."
+  }
+}
